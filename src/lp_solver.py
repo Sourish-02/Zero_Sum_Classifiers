@@ -66,8 +66,7 @@ if __name__ == "__main__":
 
     for name,M in examples:
         out = solve_margin_lp(M)
-        print(f"  {name}    ")
-        print(f"  gamma*  = {out['gamma']:.6f}")
-        print(f"  p*      = {np.round(out['p'], 4)}")
-        print(f"  q*      = {np.round(out['q'], 4)}")
-        print(f"  margins = {np.round(out['margins'], 4)}\n")
+        print(f"  gamma*  = {round(out['gamma'], 6) + 0.0:.6f}")
+        print(f"  p*      = {np.round(out['p'], 4) + 0.0}")
+        print(f"  q*      = {np.round(out['q'], 4) + 0.0}")
+        print(f"  margins = {np.round(out['margins'], 4) + 0.0}\n")
